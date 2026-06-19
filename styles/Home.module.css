@@ -1,0 +1,96 @@
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  width: 400px;
+  max-width: 90vw;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  color: #333;
+}
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.2rem;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: #0070f3;
+}
+
+.addBtn {
+  padding: 10px 20px;
+  background: #0070f3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.addBtn:hover {
+  background: #005bb5;
+}
+
+.list {
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+  gap: 8px;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.text {
+  flex: 1;
+  cursor: pointer;
+  color: #333;
+}
+
+.done {
+  flex: 1;
+  cursor: pointer;
+  text-decoration: line-through;
+  color: #999;
+}
+
+.delBtn {
+  background: none;
+  border: 1px solid #e00;
+  color: #e00;
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.delBtn:hover {
+  background: #e00;
+  color: #fff;
+}
