@@ -94,3 +94,72 @@
   background: #e00;
   color: #fff;
 }
+
+.editInput {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #0070f3;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.filters {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.filterBtn,
+.filterActive {
+  padding: 4px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.filterBtn:hover {
+  border-color: #0070f3;
+  color: #0070f3;
+}
+
+.filterActive {
+  border-color: #0070f3;
+  background: #0070f3;
+  color: #fff;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.count {
+  font-size: 0.85rem;
+}
+
+.clearBtn {
+  background: none;
+  border: 1px solid #e00;
+  color: #e00;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clearBtn:hover {
+  background: #e00;
+  color: #fff;
+}
